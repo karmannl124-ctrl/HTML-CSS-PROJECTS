@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Web Page</title>
+  </head>
+  <body>
+    Hi, my name is Karmann and I am learning web development.<br>
+    I have already learned Python before, and now I am building my first webpage!
+  </body>
+</html>
